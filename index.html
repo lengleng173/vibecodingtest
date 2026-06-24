@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Economist · January 18th 2025</title>
+<meta name="description" content="The Economist print edition for January 18th 2025. Covering Trump's agenda, LA fires, Pentagon, India-Russia ties, and more.">
+
+<!-- Preload critical fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+/* ===================================================================
+   DESIGN TOKENS — Swiss Modernism 2.0 × Editorial Grid
+   Source: UI/UX Pro Max Design System v2.6.2
+   =================================================================== */
+
+:root {
+  /* --- Primitive Tokens --- */
+  --red-600: #DC2626;
+  --red-700: #B91C1C;
+  --red-50: #FEF2F2;
+  --red-100: #FEE2E2;
+
+  --zinc-950: #09090B;
+  --zinc-900: #18181B;
+  --zinc-800: #27272A;
+  --zinc-700: #3F3F46;
+  --zinc-500: #71717A;
+  --zinc-400: #A1A1AA;
+  --zinc-300: #D4D4D8;
+  --zinc-200: #E4E4E7;
+  --zinc-100: #F4F4F5;
+  --zinc-50: #FAFAFA;
+
+  --blue-800: #1E40AF;
+  --blue-700: #1D4ED8;
+  --blue-50: #EFF6FF;
+
+  --white: #FFFFFF;
+
+  /* --- Semantic Tokens --- */
+  --color-brand: var(--red-600);
+  --color-brand-hover: var(--red-700);
+  --color-brand-light: var(--red-50);
+  --color-accent: var(--blue-800);
+  --color-accent-light: var(--blue-50);
+
+  --color-bg: var(--zinc-50);
+  --color-surface: var(--white);
+  --color-text: var(--zinc-950);
+  --color-text-secondary: var(--zinc-700);
+  --color-text-tertiary: var(--zinc-500);
+  --color-border: var(--zinc-200);
+  --color-border-light: var(--zinc-100);
+  --color-muted: var(--zinc-100);
+
+  --color-destructive: var(--red-600);
+  --color-focus-ring: var(--zinc-900);
+
+  /* --- Typography Tokens (Triple Stack: Serif + Serif + Mono) --- */
+  --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  /* Type Scale (modular: 1.25 ratio) */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;  /* 30px */
+  --text-4xl: 2.25rem;   /* 36px */
+  --text-5xl: 3rem;      /* 48px */
+  --text-6xl: 3.75rem;   /* 60px */
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.05em;
+  --tracking-wider: 0.1em;
+
+  /* --- Spacing (8px base unit) --- */
+  --space-1: 0.25rem;   /* 4px  */
+  --space-2: 0.5rem;    /* 8px  */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+
+  /* --- Grid (12-column Swiss system) --- */
+  --grid-gap: 1.5rem;
+  --grid-max: 1280px;
+
+  /* --- Elevation --- */
+  --shadow-sm: 0 1px 2px rgba(9, 9, 11, 0.04);
+  --shadow-md: 0 1px 3px rgba(9, 9, 11, 0.06), 0 1px 2px rgba(9, 9, 11, 0.04);
+  --shadow-lg: 0 4px 6px -1px rgba(9, 9, 11, 0.05), 0 2px 4px -2px rgba(9, 9, 11, 0.04);
+
+  /* --- Radii --- */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+
+  /* --- Motion --- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 350ms;
+}
+
+/* ===================================================================
+   RESET & BASE
+   =================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-padding-top: 80px; /* offset for sticky nav */
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+/* Skip to main content link */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--space-4);
+  background: var(--color-text);
+  color: var(--white);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-decoration: none;
+  z-index: 300;
+}
+.skip-link:focus {
+  top: var(--space-2);
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+/* Focus ring for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* Selection styling */
+::selection {
+  background: var(--color-brand);
+  color: var(--white);
+}
+
+/* ===================================================================
+   TOP BAR
+   =================================================================== */
+
+.top-bar {
+  background: var(--zinc-900);
+  color: var(--zinc-400);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem; /* 11px */
+  font-weight: 500;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  padding: var(--space-2) 0;
+  text-align: center;
+}
+
+.top-bar a {
+  color: var(--zinc-300);
+  text-decoration: none;
+  padding: var(--space-1) var(--space-2);
+  transition: color var(--duration-fast) var(--ease-out);
+  cursor: pointer;
+}
+.top-bar a:hover { color: var(--white); }
+
+/* ===================================================================
+   MASTHEAD — Swiss grid header
+   =================================================================== */
+
+.masthead {
+  background: var(--white);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.masthead-inner {
+  max-width: var(--grid-max);
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-8);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.masthead-logo-link { text-decoration: none; display: flex; align-items: center; }
+
+.masthead-logo {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 900;
+  color: var(--color-brand);
+  letter-spacing: var(--tracking-tight);
+  white-space: nowrap;
+  user-select: none;
+}
+.masthead-logo span { color: var(--color-text); }
+
+.masthead-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.masthead-date {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  text-align: right;
+  line-height: 1.4;
+}
+
+.masthead-divider {
+  width: 1px;
+  height: 24px;
+  background: var(--color-border);
+}
+
+/* Navigation */
+.masthead-nav {
+  display: flex;
+  gap: var(--space-6);
+  list-style: none;
+  align-items: center;
+}
+
+.masthead-nav a {
+  text-decoration: none;
+  color: var(--color-text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  padding: var(--space-1) 0;
+  transition: color var(--duration-fast) var(--ease-out);
+  cursor: pointer;
+  position: relative;
+}
+
+.masthead-nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-brand);
+  transition: width var(--duration-normal) var(--ease-out);
+}
+
+.masthead-nav a:hover,
+.masthead-nav a.active { color: var(--color-brand); }
+.masthead-nav a:hover::after,
+.masthead-nav a.active::after { width: 100%; }
+
+/* Mobile nav toggle */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--space-2);
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--color-text);
+  transition: all var(--duration-normal) var(--ease-out);
+}
+.nav-toggle span + span { margin-top: 5px; }
+
+/* ===================================================================
+   MAIN LAYOUT — 12-column grid
+   =================================================================== */
+
+.main-container {
+  max-width: var(--grid-max);
+  margin: 0 auto;
+  padding: var(--space-8);
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--grid-gap);
+}
+
+.full-width { grid-column: 1 / -1; }
+.col-8 { grid-column: span 8; }
+.col-4 { grid-column: span 4; }
+.col-6 { grid-column: span 6; }
+.col-3 { grid-column: span 3; }
+
+/* ===================================================================
+   BREADCRUMBS
+   =================================================================== */
+
+.breadcrumbs {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.breadcrumbs a {
+  color: var(--color-text-tertiary);
+  text-decoration: none;
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-out);
+}
+.breadcrumbs a:hover { color: var(--color-brand); }
+.breadcrumbs .sep { color: var(--zinc-300); user-select: none; }
+.breadcrumbs .current { color: var(--color-brand); font-weight: 500; }
+
+/* ===================================================================
+   HERO — Cover Story
+   =================================================================== */
+
+.hero {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 0;
+  background: var(--color-surface);
+  min-height: 520px;
+  position: relative;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hero-content {
+  padding: var(--space-12) var(--space-10);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 1px solid var(--color-border-light);
+}
+
+.hero-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-brand);
+  margin-bottom: var(--space-4);
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-6xl);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+  margin-bottom: var(--space-6);
+}
+
+.hero-dek {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: 400;
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-8);
+  font-style: italic;
+}
+
+.hero-footer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.hero-tag {
+  background: var(--color-brand);
+  color: var(--white);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 500;
+  padding: 3px 10px;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+
+.hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: var(--zinc-900);
+}
+
+.hero-visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(220, 38, 38, 0.12) 0%, transparent 40%),
+    linear-gradient(225deg, rgba(30, 64, 175, 0.08) 0%, transparent 40%);
+}
+
+.hero-visual-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: var(--space-8);
+}
+
+.hero-visual-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: rgba(255,255,255,0.9);
+  font-style: italic;
+  line-height: 1.3;
+  max-width: 320px;
+}
+
+.hero-visual-meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  margin-top: var(--space-4);
+}
+
+/* ===================================================================
+   SECTION HEADERS
+   =================================================================== */
+
+.section-header {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-4);
+  margin: var(--space-12) 0 var(--space-6);
+}
+
+.section-rule {
+  flex: 1;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--color-text);
+  letter-spacing: var(--tracking-tight);
+}
+
+.section-num {
+  color: var(--color-brand);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  margin-right: var(--space-2);
+}
+
+/* ===================================================================
+   FEATURED STORY (spans 8 columns)
+   =================================================================== */
+
+.featured-story {
+  grid-column: span 8;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--color-surface);
+  transition: box-shadow var(--duration-normal) var(--ease-out);
+  cursor: pointer;
+}
+.featured-story:hover { box-shadow: var(--shadow-md); }
+
+.featured-visual {
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.featured-visual-inner {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8);
+}
+
+.featured-content {
+  padding: var(--space-10);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid var(--color-border-light);
+  border-left: none;
+}
+
+.featured-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-brand);
+  margin-bottom: var(--space-3);
+}
+
+.featured-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+  margin-bottom: var(--space-4);
+}
+
+.featured-excerpt {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-6);
+}
+
+.featured-meta {
+  margin-top: auto;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  display: flex;
+  gap: var(--space-4);
+}
+
+/* Drop cap for first featured story */
+.featured-story:first-of-type .featured-excerpt::first-letter {
+  float: left;
+  font-family: var(--font-heading);
+  font-size: 4em;
+  font-weight: 900;
+  line-height: 0.8;
+  margin-right: 0.15em;
+  margin-top: 0.05em;
+  color: var(--color-brand);
+}
+
+/* ===================================================================
+   STORY CARDS (span 4 columns)
+   =================================================================== */
+
+.story-card {
+  grid-column: span 4;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow var(--duration-normal) var(--ease-out), transform var(--duration-normal) var(--ease-out);
+  cursor: pointer;
+  border: 1px solid var(--color-border-light);
+}
+
+.story-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.card-visual {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-visual-content {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  opacity: 0.9;
+}
+
+.card-body {
+  padding: var(--space-6);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.card-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-brand);
+  margin-bottom: var(--space-2);
+}
+
+.card-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+}
+
+.card-excerpt {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-footer {
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border-light);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ===================================================================
+   PULL QUOTE
+   =================================================================== */
+
+.pull-quote {
+  grid-column: span 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--space-8) var(--space-8) var(--space-8) var(--space-10);
+  border-left: 4px solid var(--color-brand);
+  background: var(--color-brand-light);
+}
+
+.pull-quote blockquote {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  font-style: italic;
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+  margin-bottom: var(--space-4);
+}
+
+.pull-quote blockquote::before { content: '\201C'; }
+.pull-quote blockquote::after { content: '\201D'; }
+
+.pull-quote cite {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+/* ===================================================================
+   SIDEBAR (spans 4 columns)
+   =================================================================== */
+
+.sidebar {
+  grid-column: span 4;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.sidebar-panel {
+  background: var(--color-surface);
+  padding: var(--space-8);
+  border: 1px solid var(--color-border-light);
+}
+
+.sidebar-heading {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-brand);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--color-text);
+}
+
+.sidebar-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.sidebar-item {
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border-light);
+}
+.sidebar-item:last-child { border-bottom: none; padding-bottom: 0; }
+
+.sidebar-item a {
+  text-decoration: none;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: var(--leading-snug);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-out);
+  display: block;
+}
+.sidebar-item a:hover { color: var(--color-brand); }
+
+.sidebar-item small {
+  display: block;
+  margin-top: var(--space-1);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+}
+
+/* Newsletter panel */
+.newsletter-panel {
+  background: var(--zinc-900);
+  color: var(--white);
+  padding: var(--space-8);
+  border: none;
+}
+
+.newsletter-panel .sidebar-heading {
+  color: var(--white);
+  border-bottom-color: var(--color-brand);
+}
+
+.newsletter-panel p {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--zinc-400);
+  line-height: var(--leading-normal);
+  margin-bottom: var(--space-6);
+}
+
+.newsletter-input {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--zinc-700);
+  background: rgba(255,255,255,0.08);
+  color: var(--white);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-3);
+  transition: border-color var(--duration-fast) var(--ease-out);
+}
+.newsletter-input::placeholder { color: var(--zinc-500); }
+.newsletter-input:focus { outline: none; border-color: var(--color-brand); }
+
+.newsletter-btn {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-brand);
+  color: var(--white);
+  border: none;
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-out);
+  min-height: 44px;
+}
+.newsletter-btn:hover { background: var(--color-brand-hover); }
+
+/* ===================================================================
+   IN BRIEF
+   =================================================================== */
+
+.brief-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.brief-item {
+  padding: var(--space-5) var(--space-6);
+  border-left: 3px solid var(--color-brand);
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: box-shadow var(--duration-fast) var(--ease-out);
+}
+.brief-item:hover { box-shadow: var(--shadow-sm); }
+
+.brief-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-brand);
+  margin-bottom: var(--space-1);
+}
+
+.brief-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+}
+
+/* ===================================================================
+   FOOTER
+   =================================================================== */
+
+.footer {
+  margin-top: var(--space-16);
+  background: var(--zinc-900);
+  color: var(--zinc-400);
+  padding: var(--space-16) var(--space-8);
+}
+
+.footer-grid {
+  max-width: var(--grid-max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--space-12);
+}
+
+.footer-brand {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 900;
+  color: var(--color-brand);
+  margin-bottom: var(--space-4);
+}
+.footer-brand span { color: var(--white); }
+
+.footer-desc {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--zinc-500);
+}
+
+.footer h4 {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  margin-bottom: var(--space-6);
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.footer-links a {
+  color: var(--zinc-500);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-out);
+}
+.footer-links a:hover { color: var(--white); }
+
+.footer-bottom {
+  max-width: var(--grid-max);
+  margin: var(--space-8) auto 0;
+  padding-top: var(--space-8);
+  border-top: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--zinc-600);
+}
+
+/* ===================================================================
+   PROGRESS BAR
+   =================================================================== */
+
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: var(--color-brand);
+  z-index: 300;
+  transition: width 0.1s linear;
+}
+
+/* ===================================================================
+   VISUAL BACKGROUNDS
+   =================================================================== */
+
+.bg-hero    { background: var(--zinc-900); }
+.bg-la      { background: linear-gradient(135deg, #1A0A0A 0%, #3B0F0F 40%, #7C2D12 100%); }
+.bg-pentagon{ background: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #334155 100%); }
+.bg-intel   { background: linear-gradient(135deg, #0C1929 0%, #1A2D4A 50%, #2D1B69 100%); }
+.bg-biden   { background: linear-gradient(135deg, #0F172A 0%, #1E3A5F 50%, #991B1B 100%); }
+.bg-polarize{ background: linear-gradient(135deg, #7F1D1D 0%, #1E293B 50%, #1E40AF 100%); }
+.bg-greenland{ background: linear-gradient(135deg, #1A2D4A 0%, #2563EB 30%, #F8FAFC 70%, #DC2626 100%); }
+.bg-canada  { background: linear-gradient(135deg, #991B1B 0%, #F8FAFC 50%, #991B1B 100%); }
+.bg-tether  { background: linear-gradient(135deg, #064E3B 0%, #059669 40%, #FCD34D 100%); }
+.bg-india   { background: linear-gradient(135deg, #B45309 0%, #F8FAFC 30%, #15803D 70%, #F8FAFC 100%); }
+.bg-nkorea  { background: linear-gradient(135deg, #991B1B 0%, #1D4ED8 50%, #18181B 100%); }
+.bg-korea   { background: linear-gradient(135deg, #B91C1C 0%, #1D4ED8 50%, #09090B 100%); }
+.bg-houthi  { background: linear-gradient(135deg, #991B1B 0%, #F8FAFC 30%, #09090B 70%, #15803D 100%); }
+.bg-china   { background: linear-gradient(135deg, #991B1B 0%, #B45309 50%, #FCD34D 100%); }
+.bg-mba     { background: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #334155 100%); }
+.bg-politics{ background: linear-gradient(135deg, #1A1A2E 0%, #2D2D44 50%, #DC2626 100%); }
+
+.vis-text {
+  font-family: var(--font-heading);
+  color: rgba(255,255,255,0.85);
+  line-height: 1.3;
+}
+
+/* ===================================================================
+   REVEAL ON SCROLL
+   =================================================================== */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delays for cards */
+.reveal-delay-1 { transition-delay: 0ms; }
+.reveal-delay-2 { transition-delay: 80ms; }
+.reveal-delay-3 { transition-delay: 160ms; }
+.reveal-delay-4 { transition-delay: 240ms; }
+
+/* ===================================================================
+   REDUCED MOTION
+   =================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ===================================================================
+   RESPONSIVE
+   =================================================================== */
+
+@media (max-width: 1024px) {
+  :root {
+    --grid-gap: 1rem;
+    --text-6xl: 2.5rem;
+    --text-3xl: 1.5rem;
+  }
+
+  .main-container {
+    padding: var(--space-6);
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .hero-content {
+    padding: var(--space-8);
+    border-right: none;
+    border-bottom: 1px solid var(--color-border-light);
+  }
+
+  .hero-visual { min-height: 240px; }
+
+  .featured-story {
+    grid-column: 1 / -1;
+  }
+
+  .story-card {
+    grid-column: span 6;
+  }
+
+  .pull-quote {
+    grid-column: span 6;
+  }
+
+  .sidebar {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brief-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .col-8, .col-4, .col-6, .col-3 {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --text-6xl: 2rem;
+    --text-4xl: 1.75rem;
+    --text-3xl: 1.375rem;
+    --text-2xl: 1.25rem;
+  }
+
+  .main-container {
+    padding: var(--space-4);
+  }
+
+  .masthead-inner {
+    padding: var(--space-3) var(--space-4);
+    flex-wrap: wrap;
+  }
+
+  .masthead-nav { display: none; }
+  .nav-toggle { display: flex; }
+
+  .masthead-logo { font-size: var(--text-lg); }
+
+  .top-bar { overflow-x: auto; white-space: nowrap; }
+
+  .hero-content { padding: var(--space-6); }
+  .hero-visual { min-height: 180px; }
+
+  .featured-story {
+    grid-template-columns: 1fr;
+  }
+  .featured-visual { min-height: 200px; }
+  .featured-content { padding: var(--space-6); border-left: 1px solid var(--color-border-light); border-top: none; }
+
+  .story-card {
+    grid-column: 1 / -1;
+  }
+  .card-visual { height: 160px; }
+
+  .pull-quote {
+    grid-column: 1 / -1;
+    padding: var(--space-6);
+  }
+
+  .sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: var(--space-2);
+    text-align: center;
+  }
+
+  .section-header { margin: var(--space-8) 0 var(--space-4); }
+  .section-rule { display: none; }
+
+  .breadcrumbs { overflow-x: auto; white-space: nowrap; padding-bottom: var(--space-3); }
+}
+
+@media (max-width: 480px) {
+  .hero-title { font-size: var(--text-4xl); }
+  .hero-dek { font-size: var(--text-base); }
+  .card-visual { height: 140px; }
+}
+
+/* ===================================================================
+   MOBILE NAV OVERLAY
+   =================================================================== */
+
+.nav-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 9, 11, 0.6);
+  z-index: 99;
+  opacity: 0;
+  transition: opacity var(--duration-normal) var(--ease-out);
+}
+
+.nav-overlay.open {
+  display: block;
+  opacity: 1;
+}
+
+.mobile-nav {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 100%;
+  background: var(--white);
+  z-index: 101;
+  padding: var(--space-12) var(--space-8);
+  transform: translateX(100%);
+  transition: transform var(--duration-normal) var(--ease-out);
+}
+
+.mobile-nav.open {
+  display: block;
+  transform: translateX(0);
+}
+
+.mobile-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.mobile-nav-list a {
+  text-decoration: none;
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  display: block;
+  padding: var(--space-2) 0;
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+.mobile-nav-list a:hover { color: var(--color-brand); }
+
+.mobile-nav-close {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  background: none;
+  border: none;
+  font-size: var(--text-xl);
+  cursor: pointer;
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+}
+
+/* ===================================================================
+   UTILITIES
+   =================================================================== */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<!-- Reading Progress -->
+<div class="reading-progress" id="readingProgress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+<!-- Top Bar -->
+<nav class="top-bar" aria-label="Quick section links">
+  <a href="#us">U.S.</a>
+  <a href="#americas">Americas</a>
+  <a href="#asia">Asia</a>
+  <a href="#international">International</a>
+  <a href="#business">Business</a>
+  <a href="#brief">In Brief</a>
+</nav>
+
+<!-- Masthead -->
+<header class="masthead" role="banner">
+  <div class="masthead-inner">
+    <a href="/" class="masthead-logo-link" aria-label="The Economist — Home">
+      <span class="masthead-logo">The <span>Economist</span></span>
+    </a>
+
+    <div class="masthead-meta">
+      <nav aria-label="Main navigation">
+        <ul class="masthead-nav" id="mainNav">
+          <li><a href="#hero" class="active">Cover</a></li>
+          <li><a href="#us">U.S.</a></li>
+          <li><a href="#americas">Americas</a></li>
+          <li><a href="#asia">Asia</a></li>
+          <li><a href="#international">World</a></li>
+          <li><a href="#business">Business</a></li>
+        </ul>
+      </nav>
+      <span class="masthead-divider" aria-hidden="true"></span>
+      <time class="masthead-date" datetime="2025-01-18">January 18<sup>th</sup> 2025<br>Print Edition</time>
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav Overlay -->
+<div class="nav-overlay" id="navOverlay"></div>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close navigation menu">✕</button>
+  <ul class="mobile-nav-list">
+    <li><a href="#hero">Cover Story</a></li>
+    <li><a href="#us">United States</a></li>
+    <li><a href="#americas">The Americas</a></li>
+    <li><a href="#asia">Asia</a></li>
+    <li><a href="#international">International</a></li>
+    <li><a href="#business">Business</a></li>
+    <li><a href="#brief">In Brief</a></li>
+  </ul>
+</nav>
+
+<!-- ===================================================================
+     MAIN CONTENT
+     =================================================================== -->
+
+<main class="main-container" id="main-content">
+
+  <!-- Breadcrumbs -->
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span class="sep" aria-hidden="true">/</span>
+    <a href="#">Print Edition</a>
+    <span class="sep" aria-hidden="true">/</span>
+    <span class="current">January 18, 2025</span>
+  </nav>
+
+  <!-- ===== HERO: LEAD STORY ===== -->
+  <article class="hero reveal" id="hero" aria-labelledby="hero-title">
+    <div class="hero-content">
+      <p class="hero-kicker">Briefing · Cover Story</p>
+      <h1 class="hero-title" id="hero-title">The Right in Congress and the Courts Will Reshape Donald Trump's Agenda</h1>
+      <p class="hero-dek">Slender Republican majorities, divergent House-Senate dynamics, and an independent judiciary mean the president-elect will face constant friction — even from his own party. The gears of American government were deliberately sprinkled with sand.</p>
+      <div class="hero-footer">
+        <span class="hero-tag">Politics</span>
+        <time datetime="2025-01-16">January 16, 2025</time>
+        <span>12 min read</span>
+      </div>
+    </div>
+    <div class="hero-visual bg-politics" aria-hidden="true">
+      <div class="hero-visual-content">
+        <p class="hero-visual-title">America's founding fathers designed a system in which the gears were deliberately sprinkled with sand.</p>
+        <p class="hero-visual-meta">The Economist · Briefing</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== UNITED STATES ===== -->
+  <div class="section-header" id="us">
+    <span class="section-num">01</span>
+    <h2 class="section-title">United States</h2>
+    <span class="section-rule" aria-hidden="true"></span>
+  </div>
+
+  <!-- LA Fires (Featured) -->
+  <article class="featured-story reveal reveal-delay-1" aria-labelledby="ft1-title">
+    <div class="featured-visual bg-la" aria-hidden="true">
+      <div class="featured-visual-inner">
+        <p class="vis-text" style="font-size:var(--text-2xl);font-weight:600;font-style:italic;max-width:280px;text-align:center;">More than 12,000 buildings destroyed. At least 25 dead. Parts of Altadena look as though a bomb has gone off.</p>
+      </div>
+    </div>
+    <div class="featured-content">
+      <p class="featured-kicker">The Fires — and Next Time</p>
+      <h3 class="featured-title" id="ft1-title">How Will Calamity Change Los Angeles?</h3>
+      <p class="featured-excerpt">Short-sighted policies amplified the destruction. Climate change, NIMBYism, and California's penchant for ballot-measure governance have all played a role. Will LA — and the state — learn from their mistakes before the 2028 Olympics?</p>
+      <div class="featured-meta">
+        <time datetime="2025-01-13">Jan 13, 2025</time>
+        <span>8 min read</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Pentagon -->
+  <article class="story-card reveal reveal-delay-2" aria-labelledby="card-pentagon">
+    <div class="card-visual bg-pentagon" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:3rem;filter:grayscale(0.3);">⬡</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">The Mightiest Bureaucracy</p>
+      <h3 class="card-title" id="card-pentagon">How Hard Is It to Run the Pentagon?</h3>
+      <p class="card-excerpt">Pete Hegseth, a Fox News host and former platoon leader, is Trump's pick to lead an $800bn enterprise that owns nearly 30m acres. The secretary of defence is always on duty — James Mattis reportedly slept in gym clothes fearing a middle-of-the-night nuclear order.</p>
+      <div class="card-footer">
+        <time datetime="2025-01-12">Jan 12</time>
+        <span>7 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Tulsi Gabbard -->
+  <article class="story-card reveal reveal-delay-3" aria-labelledby="card-gabbard">
+    <div class="card-visual bg-intel" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">◈</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">Damascene Excursion</p>
+      <h3 class="card-title" id="card-gabbard">Tulsi Gabbard, Sean Penn and the Hunt for an American Hostage</h3>
+      <p class="card-excerpt">A controversial trip to Syria in 2017 produced the last known sighting of journalist Austin Tice. As Trump's nominee for DNI faces Senate scrutiny, new details emerge about her role as a conduit between Trump and Assad.</p>
+      <div class="card-footer">
+        <time datetime="2025-01-15">Jan 15</time>
+        <span>10 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Partisan Sentiment -->
+  <article class="story-card reveal reveal-delay-4" aria-labelledby="card-sentiment">
+    <div class="card-visual bg-polarize" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">◫</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">Seeing Red, Feeling Blue</p>
+      <h3 class="card-title" id="card-sentiment">How Flush Americans Feel Depends on Their Views of Trump</h3>
+      <p class="card-excerpt">After the election, Republican consumer sentiment surged 63% while Democratic sentiment dropped 27%. Republicans now expect 0.1% inflation; Democrats predict 4.2%. Partisanship now colours even the most straightforward economic questions.</p>
+      <div class="card-footer">
+        <time datetime="2025-01-14">Jan 14</time>
+        <span>5 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Pull Quote -->
+  <aside class="pull-quote reveal" aria-label="Notable quote">
+    <blockquote>His administration will look less like an interregnum than like <span style="color:var(--color-brand);">MAGA-lite</span>.</blockquote>
+    <cite>— Lexington Column, on Joe Biden's presidency</cite>
+  </aside>
+
+  <!-- Biden Serving Trump -->
+  <article class="story-card reveal reveal-delay-1" aria-labelledby="card-biden">
+    <div class="card-visual bg-biden" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">◧</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">Lexington · Column</p>
+      <h3 class="card-title" id="card-biden">How Joe Biden Wound Up Serving Donald Trump</h3>
+      <p class="card-excerpt">On trade, industrial policy, energy, and foreign affairs, Biden's term can be viewed less as a radical departure from Trump's than as MAGA-lite. Biden fulfilled Trump's Afghanistan withdrawal plan and kept his China sanctions — piling on more.</p>
+      <div class="card-footer">
+        <time datetime="2025-01-16">Jan 16</time>
+        <span>7 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- LA Smoke -->
+  <article class="story-card reveal reveal-delay-2" aria-labelledby="card-smoke">
+    <div class="card-visual" style="background:linear-gradient(135deg,#374151 0%,#6B7280 50%,#9CA3AF 100%);" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">◐</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">Smoke Alarm</p>
+      <h3 class="card-title" id="card-smoke">How Bad Will the Smoke Be for Angelenos' Health?</h3>
+      <p class="card-excerpt">Long-term exposure to wildfire smoke is linked to increased mortality from heart disease and diabetes. Half a million children affected by school closures — with an estimated three to four days of learning loss for primary-school pupils.</p>
+      <div class="card-footer">
+        <time datetime="2025-01-16">Jan 16</time>
+        <span>4 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== THE AMERICAS ===== -->
+  <div class="section-header" id="americas">
+    <span class="section-num">02</span>
+    <h2 class="section-title">The Americas</h2>
+    <span class="section-rule" aria-hidden="true"></span>
+  </div>
+
+  <!-- Greenland/Panama (Featured) -->
+  <article class="featured-story reveal" aria-labelledby="ft2-title">
+    <div class="featured-visual bg-greenland" aria-hidden="true">
+      <div class="featured-visual-inner">
+        <p class="vis-text" style="font-size:var(--text-2xl);font-weight:600;font-style:italic;max-width:280px;text-align:center;">"Every square metre of the canal belongs to Panama and will continue to do so."</p>
+      </div>
+    </div>
+    <div class="featured-content">
+      <p class="featured-kicker">The Trump Doctrine</p>
+      <h3 class="featured-title" id="ft2-title">From Greenland to Panama and Mexico, Leaders Are in Shock</h3>
+      <p class="featured-excerpt">Donald Trump eyes fine new pieces of real estate in the Americas and beyond — demanding the Panama Canal back, eyeing Greenland, and proposing Canada as the 51st state. The new doctrine: demanding deference, not building reliable partnerships.</p>
+      <div class="featured-meta">
+        <time datetime="2025-01-14">Jan 14, 2025</time>
+        <span>8 min read</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Canada MAID -->
+  <article class="story-card reveal reveal-delay-1" aria-labelledby="card-maid">
+    <div class="card-visual bg-canada" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">◴</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">Choosing Your Moment</p>
+      <h3 class="card-title" id="card-maid">Canada Has Adopted Assisted Dying Faster Than Anywhere on Earth</h3>
+      <p class="card-excerpt">15,343 Canadians chose MAID in 2023 — 4.7% of all deaths. Quebec now leads the world at 7.2%, allowing advance requests for those with degenerative illnesses. "People are smiling 15 minutes before they know they are going to die."</p>
+      <div class="card-footer">
+        <time datetime="2025-01-16">Jan 16</time>
+        <span>6 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Tether -->
+  <article class="story-card reveal reveal-delay-2" aria-labelledby="card-tether">
+    <div class="card-visual bg-tether" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">◗</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">Crypto Coup</p>
+      <h3 class="card-title" id="card-tether">Tether's Move to El Salvador Is a Win for President Bukele</h3>
+      <p class="card-excerpt">The world's leading stablecoin firm chose El Salvador for its first physical HQ. Its market value is 3.5× the country's GDP. Bukele has doubled his money on bitcoin — now worth $585m — but the IMF forced him to curb his crypto embrace.</p>
+      <div class="card-footer">
+        <time datetime="2025-01-16">Jan 16</time>
+        <span>4 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== ASIA ===== -->
+  <div class="section-header" id="asia">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Asia</h2>
+    <span class="section-rule" aria-hidden="true"></span>
+  </div>
+
+  <!-- India-Russia (Featured) -->
+  <article class="featured-story reveal" aria-labelledby="ft3-title">
+    <div class="featured-visual bg-india" aria-hidden="true">
+      <div class="featured-visual-inner">
+        <p class="vis-text" style="font-size:var(--text-2xl);font-weight:600;font-style:italic;max-width:280px;text-align:center;">$17bn in fresh deals. 40% of India's oil now comes from Russia — up from just 2% in 2021.</p>
+      </div>
+    </div>
+    <div class="featured-content">
+      <p class="featured-kicker">Old Friends, New Plans</p>
+      <h3 class="featured-title" id="ft3-title">India's Faustian Pact with Russia Is Strengthening</h3>
+      <p class="featured-excerpt">Rather than winding down Cold War friendship, India is deepening defence and energy ties — betting Trump's return will make this less controversial. A $13bn/year oil deal and a $4bn radar system are the latest gambles. The risks, however, are severe.</p>
+      <div class="featured-meta">
+        <time datetime="2025-01-13">Jan 13, 2025</time>
+        <span>7 min read</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- North Korea -->
+  <article class="story-card reveal reveal-delay-1" aria-labelledby="card-nk">
+    <div class="card-visual bg-nkorea" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">⬢</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">Terms of Trade</p>
+      <h3 class="card-title" id="card-nk">What North Korea Gains by Sending Troops to Russia</h3>
+      <p class="card-excerpt">12,000 elite troops deployed, ~300 killed, 2,700 wounded. In exchange: fuel, food, hard currency, and possibly ICBM blueprints. Kim Jong Un has clearly decided the rewards outweigh the risks. "There's a blood debt now."</p>
+      <div class="card-footer">
+        <time datetime="2025-01-15">Jan 15</time>
+        <span>6 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- South Korea -->
+  <article class="story-card reveal reveal-delay-2" aria-labelledby="card-sk">
+    <div class="card-visual bg-korea" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">◰</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">K-Drama</p>
+      <h3 class="card-title" id="card-sk">After the President's Arrest, What Next for South Korea?</h3>
+      <p class="card-excerpt">3,000 police breached Yoon Suk Yeol's compound at dawn. A sitting president has never been arrested before. The country is dangerously divided: 64% support impeachment, down from 75% a month ago. The drama is far from its finale.</p>
+      <div class="card-footer">
+        <time datetime="2025-01-15">Jan 15</time>
+        <span>6 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Arkadag -->
+  <article class="story-card reveal reveal-delay-3" aria-labelledby="card-arkadag">
+    <div class="card-visual" style="background:linear-gradient(135deg,#064E3B 0%,#047857 50%,#34D399 100%);" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">⬡</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">61–0</p>
+      <h3 class="card-title" id="card-arkadag">Is Arkadag the World's Greatest Football Team?</h3>
+      <p class="card-excerpt">Founded by Turkmenistan's dictator, the club won 61 straight matches. Guinness denied recognition — doubts about league governance make verification impossible. The sports-mad potentate designed the strip, the logo, and the stadium himself.</p>
+      <div class="card-footer">
+        <time datetime="2025-01-15">Jan 15</time>
+        <span>4 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== INTERNATIONAL ===== -->
+  <div class="section-header" id="international">
+    <span class="section-num">04</span>
+    <h2 class="section-title">International</h2>
+    <span class="section-rule" aria-hidden="true"></span>
+  </div>
+
+  <!-- Houthis (Featured) -->
+  <article class="featured-story reveal" aria-labelledby="ft4-title">
+    <div class="featured-visual bg-houthi" aria-hidden="true">
+      <div class="featured-visual-inner">
+        <p class="vis-text" style="font-size:var(--text-2xl);font-weight:600;font-style:italic;max-width:280px;text-align:center;">$180m/month in protection fees. Egypt has lost $7bn in canal revenue.</p>
+      </div>
+    </div>
+    <div class="featured-content">
+      <p class="featured-kicker">The Red Sea Shakedown</p>
+      <h3 class="featured-title" id="ft4-title">Inside the Houthis' Moneymaking Machine</h3>
+      <p class="featured-excerpt">UN experts estimate the Houthis collect $180m per month in fees for safe passage. Chinese ships pay dramatically lower insurance — as little as 0.35% of vessel value versus 2% for Western firms. A geopolitical arbitrage is underway.</p>
+      <div class="featured-meta">
+        <time datetime="2025-01-18">Jan 18, 2025</time>
+        <span>9 min read</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- China Latin America -->
+  <article class="story-card reveal reveal-delay-1" aria-labelledby="card-china">
+    <div class="card-visual bg-china" aria-hidden="true">
+      <div class="card-visual-content" style="font-size:2.5rem;">◇</div>
+    </div>
+    <div class="card-body">
+      <p class="card-kicker">The Telegram</p>
+      <h3 class="card-title" id="card-china">Marco Rubio Will Find China Is Hard to Beat in Latin America</h3>
+      <p class="card-excerpt">China buys lithium, copper, and bull semen — and doesn't export ideology. "With China, ideology is clearly in second place. We are lithium, copper and food for them." To compete, America must offer alternatives, not just lectures.</p>
+      <div class="card-footer">
+        <time datetime="2025-01-14">Jan 14</time>
+        <span>6 min</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== BUSINESS ===== -->
+  <div class="section-header" id="business">
+    <span class="section-num">05</span>
+    <h2 class="section-title">Business</h2>
+    <span class="section-rule" aria-hidden="true"></span>
+  </div>
+
+  <!-- MBA (Featured) -->
+  <article class="featured-story reveal" aria-labelledby="ft5-title">
+    <div class="featured-visual bg-mba" aria-hidden="true">
+      <div class="featured-visual-inner">
+        <p class="vis-text" style="font-size:var(--text-2xl);font-weight:600;font-style:italic;max-width:280px;text-align:center;">At MIT Sloan, only 62% had job offers at graduation — down from 82% a decade ago.</p>
+      </div>
+    </div>
+    <div class="featured-content">
+      <p class="featured-kicker">School's Out</p>
+      <h3 class="featured-title" id="ft5-title">Why Elite MBA Graduates Are Struggling to Find Jobs</h3>
+      <p class="featured-excerpt">At the top 15 business schools, the share of students accepting a job within 3 months fell 6 points to 84%. Consulting and banking — long the twin engines of MBA placement — are pulling back. Meanwhile, Elon Musk laments "the number of MBAs running big firms."</p>
+      <div class="featured-meta">
+        <time datetime="2025-01-14">Jan 14, 2025</time>
+        <span>8 min read</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== ALSO IN THIS ISSUE ===== -->
+  <div class="section-header" id="brief">
+    <span class="section-num">06</span>
+    <h2 class="section-title">Also in This Issue</h2>
+    <span class="section-rule" aria-hidden="true"></span>
+  </div>
+
+  <div class="brief-grid full-width reveal">
+    <div class="brief-item">
+      <p class="brief-kicker">Business</p>
+      <p class="brief-title">Can the Gulf States Become Tech Superpowers?</p>
+    </div>
+    <div class="brief-item">
+      <p class="brief-kicker">Business</p>
+      <p class="brief-title">One of the Biggest Energy IPOs in a Decade Could Be Around the Corner</p>
+    </div>
+    <div class="brief-item">
+      <p class="brief-kicker">Business</p>
+      <p class="brief-title">Will Elon Musk Scrap His Plan to Invest in a Gigafactory in Mexico?</p>
+    </div>
+    <div class="brief-item">
+      <p class="brief-kicker">Business</p>
+      <p class="brief-title">Germany Is Going Nuts for Dubai Chocolate</p>
+    </div>
+    <div class="brief-item">
+      <p class="brief-kicker">Business</p>
+      <p class="brief-title">The UFC, Dana White and the Rise of Bloodsport Entertainment</p>
+    </div>
+    <div class="brief-item">
+      <p class="brief-kicker">Finance & Economics</p>
+      <p class="brief-title">What Trump 2.0 Means for Markets — The Year Ahead</p>
+    </div>
+  </div>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" aria-label="Sidebar">
+
+    <!-- Most Read -->
+    <section class="sidebar-panel" aria-labelledby="sb-mostread">
+      <h3 class="sidebar-heading" id="sb-mostread">Most Read</h3>
+      <ul class="sidebar-list">
+        <li class="sidebar-item">
+          <a href="#hero">The Right in Congress and the Courts Will Reshape Donald Trump's Agenda</a>
+          <small>Briefing · 12 min</small>
+        </li>
+        <li class="sidebar-item">
+          <a href="#">From Greenland to Panama — Leaders Are in Shock</a>
+          <small>The Americas · 8 min</small>
+        </li>
+        <li class="sidebar-item">
+          <a href="#">How Will Calamity Change Los Angeles?</a>
+          <small>United States · 8 min</small>
+        </li>
+        <li class="sidebar-item">
+          <a href="#">India's Faustian Pact with Russia Is Strengthening</a>
+          <small>Asia · 7 min</small>
+        </li>
+        <li class="sidebar-item">
+          <a href="#">Why Elite MBA Graduates Are Struggling to Find Jobs</a>
+          <small>Business · 8 min</small>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-panel" aria-labelledby="sb-newsletter">
+      <h3 class="sidebar-heading" id="sb-newsletter">The Economist Newsletter</h3>
+      <p>Stay on top of global affairs with our daily briefing — fast analysis of the most important stories, delivered to your inbox every morning.</p>
+      <form id="newsletterForm">
+        <label for="email" class="sr-only">Email address</label>
+        <input type="email" id="email" class="newsletter-input" placeholder="Your email address" inputmode="email" autocomplete="email" required>
+        <button type="submit" class="newsletter-btn">Subscribe Free →</button>
+      </form>
+    </section>
+
+    <!-- Editor's Picks -->
+    <section class="sidebar-panel" aria-labelledby="sb-picks">
+      <h3 class="sidebar-heading" id="sb-picks">Editor's Picks</h3>
+      <ul class="sidebar-list">
+        <li class="sidebar-item">
+          <a href="#">How Joe Biden Wound Up Serving Donald Trump</a>
+          <small>Lexington · Column</small>
+        </li>
+        <li class="sidebar-item">
+          <a href="#">Tulsi Gabbard, Sean Penn and the Hunt for an American Hostage</a>
+          <small>Investigation</small>
+        </li>
+        <li class="sidebar-item">
+          <a href="#">What North Korea Gains by Sending Troops to Russia</a>
+          <small>Defence · Analysis</small>
+        </li>
+        <li class="sidebar-item">
+          <a href="#">Marco Rubio Will Find China Is Hard to Beat in Latin America</a>
+          <small>Diplomacy</small>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Quote -->
+    <aside class="sidebar-panel" style="background:var(--color-brand-light);border-left:4px solid var(--color-brand);" aria-label="Quote of the week">
+      <blockquote style="font-family:var(--font-heading);font-size:var(--text-lg);font-weight:600;font-style:italic;line-height:var(--leading-snug);color:var(--color-text);">
+        &ldquo;America's founding fathers, for good or for ill, designed a system of government in which the gears were deliberately sprinkled with sand. Mr Trump will never get them running smoothly.&rdquo;
+      </blockquote>
+      <cite style="display:block;margin-top:var(--space-4);font-family:var(--font-mono);font-size:var(--text-xs);font-weight:500;color:var(--color-text-tertiary);text-transform:uppercase;letter-spacing:0.05em;font-style:normal;">— The Economist · Briefing</cite>
+    </aside>
+  </aside>
+
+</main>
+
+<!-- ===================================================================
+     FOOTER
+     =================================================================== -->
+
+<footer class="footer" role="contentinfo">
+  <div class="footer-grid">
+    <div>
+      <p class="footer-brand">The <span>Economist</span></p>
+      <p class="footer-desc">Independent journalism since 1843. This web edition showcases the January 18th 2025 print issue. Content extracted from the original edition and reformatted for digital reading.</p>
+    </div>
+    <div>
+      <h4>Sections</h4>
+      <ul class="footer-links">
+        <li><a href="#us">United States</a></li>
+        <li><a href="#americas">The Americas</a></li>
+        <li><a href="#asia">Asia</a></li>
+        <li><a href="#international">International</a></li>
+        <li><a href="#business">Business</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <ul class="footer-links">
+        <li><a href="https://www.economist.com" target="_blank" rel="noopener">Economist.com</a></li>
+        <li><a href="#">Print Edition Archive</a></li>
+        <li><a href="#">Newsletters &amp; Alerts</a></li>
+        <li><a href="#">Podcasts &amp; Audio</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2025 The Economist Newspaper Limited. All rights reserved.</span>
+    <span>January 18, 2025 · Print Edition Replica</span>
+  </div>
+</footer>
+
+<!-- ===================================================================
+     SCRIPTS
+     =================================================================== -->
+
+<script>
+(function() {
+  'use strict';
+
+  // ── Reading Progress Bar ──────────────────────────────────────────
+  const progressBar = document.getElementById('readingProgress');
+
+  function updateProgress() {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = docHeight > 0 ? Math.min((scrollTop / docHeight) * 100, 100) : 0;
+    progressBar.style.width = progress + '%';
+    progressBar.setAttribute('aria-valuenow', Math.round(progress));
+  }
+
+  // ── Mobile Navigation ─────────────────────────────────────────────
+  const navToggle = document.getElementById('navToggle');
+  const navOverlay = document.getElementById('navOverlay');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileNavClose = document.getElementById('mobileNavClose');
+
+  function openMobileNav() {
+    navOverlay.classList.add('open');
+    mobileNav.classList.add('open');
+    navToggle.setAttribute('aria-expanded', 'true');
+    navToggle.setAttribute('aria-label', 'Close navigation menu');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeMobileNav() {
+    navOverlay.classList.remove('open');
+    mobileNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.setAttribute('aria-label', 'Open navigation menu');
+    document.body.style.overflow = '';
+  }
+
+  navToggle.addEventListener('click', function() {
+    if (mobileNav.classList.contains('open')) {
+      closeMobileNav();
+    } else {
+      openMobileNav();
+    }
+  });
+
+  navOverlay.addEventListener('click', closeMobileNav);
+  mobileNavClose.addEventListener('click', closeMobileNav);
+
+  // Close mobile nav when a link is clicked
+  const mobileLinks = mobileNav.querySelectorAll('a');
+  for (let i = 0; i < mobileLinks.length; i++) {
+    mobileLinks[i].addEventListener('click', closeMobileNav);
+  }
+
+  // Close mobile nav on Escape key
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
+      closeMobileNav();
+      navToggle.focus();
+    }
+  });
+
+  // Reset mobile nav on window resize
+  window.addEventListener('resize', function() {
+    if (window.innerWidth > 768 && mobileNav.classList.contains('open')) {
+      closeMobileNav();
+    }
+  });
+
+  // ── Active Navigation Link on Scroll ──────────────────────────────
+  const sections = document.querySelectorAll('.section-header[id]');
+  const heroSection = document.getElementById('hero');
+  const navLinks = document.querySelectorAll('.masthead-nav a');
+
+  function updateActiveNav() {
+    let current = '';
+    const scrollY = window.scrollY + 120;
+
+    // Check hero first
+    if (heroSection && scrollY >= heroSection.offsetTop && scrollY < heroSection.offsetTop + heroSection.offsetHeight) {
+      current = 'hero';
+    }
+
+    // Check sections
+    for (let i = 0; i < sections.length; i++) {
+      if (scrollY >= sections[i].offsetTop) {
+        current = sections[i].getAttribute('id');
+      }
+    }
+
+    for (let j = 0; j < navLinks.length; j++) {
+      navLinks[j].classList.remove('active');
+      if (navLinks[j].getAttribute('href') === '#' + current) {
+        navLinks[j].classList.add('active');
+      }
+    }
+  }
+
+  // ── Reveal on Scroll ──────────────────────────────────────────────
+  const reveals = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    const windowHeight = window.innerHeight;
+    const revealPoint = 80; // px from bottom
+
+    for (let i = 0; i < reveals.length; i++) {
+      const revealTop = reveals[i].getBoundingClientRect().top;
+      if (revealTop < windowHeight - revealPoint) {
+        reveals[i].classList.add('visible');
+      }
+    }
+  }
+
+  // ── Unified Scroll Handler (progress + nav + reveal) ────────────
+  let scrollTicking = false;
+  window.addEventListener('scroll', function() {
+    if (!scrollTicking) {
+      requestAnimationFrame(function() {
+        updateProgress();
+        updateActiveNav();
+        revealOnScroll();
+        scrollTicking = false;
+      });
+      scrollTicking = true;
+    }
+  }, { passive: true });
+
+  // Trigger reveal on load
+  revealOnScroll();
+
+  // ── Newsletter Form ──────────────────────────────────────────────
+  const newsletterForm = document.getElementById('newsletterForm');
+  if (newsletterForm) {
+    newsletterForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for subscribing!');
+    });
+  }
+
+  // ── Smooth scroll for hash links (keyboard accessible) ────────────
+  document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>

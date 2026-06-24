@@ -11,6 +11,9 @@ __pycache__/
 .vscode/
 .idea/
 
+# Claude Code secrets
+.claude/mcp.json
+
 # OS
 .DS_Store
 Thumbs.db

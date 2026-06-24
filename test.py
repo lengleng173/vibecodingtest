@@ -8,19 +8,26 @@ formatter = logging.Formatter(
     datefmt="%Y-%m-%d %H:%M:%S",
 )
 
-# 控制台输出
-console_handler = logging.StreamHandler()
-console_handler.setFormatter(formatter)
-logger.addHandler(console_handler)
+# 避免重复导入时添加重复 handler
+if not logger.handlers:
+    # 控制台输出
+    console_handler = logging.StreamHandler()
+    console_handler.setFormatter(formatter)
+    logger.addHandler(console_handler)
 
-# 文件输出
-file_handler = logging.FileHandler("test.log", encoding="utf-8")
-file_handler.setFormatter(formatter)
-logger.addHandler(file_handler)
+    # 文件输出
+    file_handler = logging.FileHandler("test.log", encoding="utf-8")
+    file_handler.setFormatter(formatter)
+    logger.addHandler(file_handler)
 
 
 def add(a: int | float, b: int | float) -> int | float:
     """返回两个数字的和。"""
+    # bool 是 int 的子类，需显式拒绝以避免 True/False 被当作 1/0
+    if isinstance(a, bool) or isinstance(b, bool):
+        logger.error("add() 接收到 bool 类型: a=%s (%s), b=%s (%s)", a, type(a).__name__, b, type(b).__name__)
+        raise TypeError(f"add() 不支持 bool 类型，收到了 {type(a).__name__} 和 {type(b).__name__}")
+
     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
         logger.error("add() 接收到无效类型: a=%s (%s), b=%s (%s)", a, type(a).__name__, b, type(b).__name__)
         raise TypeError(f"add() 只支持 int 或 float，收到了 {type(a).__name__} 和 {type(b).__name__}")
